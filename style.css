@@ -1,0 +1,39 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f4f7fa;
+    font-family: Arial, sans-serif;
+}
+
+.content {
+    text-align: center;
+}
+
+.status-banner {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%) translateY(-100px);
+    padding: 12px 18px;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 14px;
+    transition: 0.3s ease;
+    opacity: 0;
+}
+
+.status-banner.show {
+    transform: translateX(-50%) translateY(0);
+    opacity: 1;
+}
+
+.offline {
+    background: #d32f2f;
+}
+
+.online {
+    background: #2e7d32;
+}
